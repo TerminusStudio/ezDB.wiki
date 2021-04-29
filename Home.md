@@ -53,4 +53,4 @@ Each successive layer depends on the previous layer to function. The list below 
 # License
 Copyright © Terminus Studio
 
-Licensed under the MIT license, see [LICENSE.md](https://github.com/TerminusStudio/ezDB/blob/dev/License.md) for details.
+Licensed under the MIT license, see [LICENSE.md](https://github.com/TerminusStudio/ezDB/blob/dev/LICENSE.md) for details.
