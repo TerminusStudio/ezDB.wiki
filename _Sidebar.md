@@ -1,0 +1,13 @@
+# [Home](https://github.com/Sugavanas/ezDB/wiki/Home)
+* [1 - Connection](https://github.com/Sugavanas/ezDB/wiki/1.-Connection)
+* [2 - Builder](https://github.com/Sugavanas/ezDB/wiki/2.-Builder)
+* [3 - Model](https://github.com/Sugavanas/ezDB/wiki/3.-Model)
+
+***
+
+## Other Classes
+* [DB](https://github.com/Sugavanas/ezDB/wiki/DB)
+* [Raw](https://github.com/Sugavanas/ezDB/wiki/Raw)
+
+## Debugging
+* [Log](https://github.com/Sugavanas/ezDB/wiki/Logs)
